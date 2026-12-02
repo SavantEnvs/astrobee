@@ -1,0 +1,11 @@
+project: savantenvs/astrobee
+target: fuzz_camera_params
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_camera_params
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_camera_params/testsuite

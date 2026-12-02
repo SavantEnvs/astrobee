@@ -1,0 +1,16 @@
+%YAML:1.0
+---
+width: 1280
+height: 960
+undistorted_width: 1600
+undistorted_height: 1200
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 608.8, 0., 632.5, 0., 607.6, 549.1, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 4
+   dt: d
+   data: [ -0.25, 0.07, 0.001, -0.0005 ]

@@ -1,0 +1,11 @@
+project: savantenvs/astrobee
+target: fuzz_vive_reports
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_vive_reports
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_vive_reports/testsuite
